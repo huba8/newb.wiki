@@ -1,3 +1,4 @@
+#This is a draf. Delete the page when finalized and move it to homepage.  
 从来没有翻墙过的小白一头雾水，不知道从何下手。
 同时有一个鸡和蛋的问题。很多翻墙工具，不先翻墙是下载不到的。本教程就是解决这个最基本的问题
 
