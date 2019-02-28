@@ -5,9 +5,12 @@
 想翻牆得先學轉區 https://support.apple.com/zh-cn/HT201389
 ( 請補充小白可以看懂的圖片教程） 
 完成轉區以後下載outline, 記住不要下載山寨的，認準Jigsaw開發的。
+打開outline 添加服務器，粘貼SS服務器地址 ss:// （這個地址需要每天更新， 因為小白在翻牆之間無法登錄free-ss獲取服務器地址
 （補充圖片）
+
 然後上
 https://free-ss.site/ 獲得免費SS翻牆服務器，每天更新
+
 （補充圖片）
 把鏈接複製，粘貼到Outline裡面就可以翻牆了。
 
